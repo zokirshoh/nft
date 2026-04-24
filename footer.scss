@@ -1,0 +1,40 @@
+footer {
+  margin-top: 700px;
+  width: 1520px;
+  height: 334.0000915527344px;
+  background-color: #3b3b3b;
+  color: #ffffff;
+  .container5 {
+    padding: 40px 146.29px;
+    @include flex(center, space-between, 107px);
+    h5 {
+      @include font(700, 22px, 0%, #ffffff);
+      font-family: "Space Mono";
+    }
+    p {
+      @include font(400, 16px, 0%, #cccccc);
+    }
+    .right {
+      input {
+        padding: 19px 20px;
+        border-radius: 20px;
+        border: none;
+        @include font(400, 16px, 0%, #2b2b2b);
+        font-family: "Work Sans";
+      }
+      button {
+        border: none;
+        border-radius: 20px;
+        padding: 19px 50px;
+        @include font(600, 16px, 0%, #ffffff);
+        background-color: #a259ff;
+        position: relative;
+        right: 45px;
+      }
+    }
+  }
+  .top {
+    padding: 20px 105.29px;
+    border: 1px solid #858584;
+  }
+}

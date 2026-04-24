@@ -1,0 +1,16 @@
+@import "./mixin.scss";
+@import "./nav.scss";
+@import "./header.scss";
+@import "./section.scss";
+@import "./cards.scss";
+@import "./footer.scss";
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family: "Work Sans", sans-serif;
+    background-color: #2B2B2B;
+}

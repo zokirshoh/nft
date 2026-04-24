@@ -1,0 +1,317 @@
+nav {
+  padding: 34px 50px;
+}
+nav .container .logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+nav .container .logo button {
+  font-family: "Work Sans";
+  padding: 19px 30px;
+  width: 152px;
+  height: 60px;
+  gap: 12px;
+  border-radius: 20px;
+  background-color: #a259ff;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  display: flex;
+  border: none;
+}
+nav .container .links {
+  gap: 30px;
+  margin-left: 190px;
+}
+nav .container .links a {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+
+header {
+  width: 1519px;
+  height: 655px;
+  background-image: url("/images/Image PlaceHolder.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+section {
+  padding: 40px 155px;
+  height: 870px;
+  display: flex;
+  justify-content: space-between;
+}
+section .auc {
+  width: 295px;
+  height: 237px;
+}
+section .container1 .navtext h2 {
+  font-weight: 600;
+  font-size: 51px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  font-family: "Work Sans";
+}
+section .container1 .navtext span {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #858584;
+  font-family: "Work Sans";
+}
+section .container1 .navtext h4 {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #858584;
+  font-family: "Space Mono";
+}
+section .container1 .navtext h5 {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  font-family: "Space Mono";
+}
+section .container1 .text h4 {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #858584;
+  font-family: "Space Mono";
+}
+section .container1 .text p {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  font-family: "Work Sans";
+}
+section .container1 .text .View {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  display: flex;
+}
+section .container1 .text .btns button {
+  padding: 12px 30px;
+  width: 150px;
+  height: 46px;
+  padding-right: 30px;
+  padding-left: 30px;
+  gap: 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  background-color: #3B3B3B;
+  border: none;
+}
+
+.blog {
+  margin-top: 325px;
+  padding: 80px 145px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 150px;
+}
+.blog h3 {
+  font-weight: 600;
+  font-size: 38px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  font-family: "Work Sans";
+}
+.blog button {
+  padding: 19px 50px;
+  display: flex;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  width: 267px;
+  height: 60px;
+  padding-right: 50px;
+  margin-right: 85px;
+  border-radius: 20px;
+  border-width: 2px;
+  border: 2px solid #a259ff;
+  background-color: #2b2b2b;
+}
+
+.card {
+  height: 1200px;
+  padding: 80px 145px;
+  gap: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.card .cards {
+  padding-top: 15px;
+  gap: 25px;
+}
+.card .cards .text3 {
+  width: 330px;
+  height: 213px;
+  background-color: #3b3b3b;
+  position: relative;
+  top: -10px;
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+  padding: 20px 30px;
+}
+.card .cards .text3 h5 {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.card .cards .text3 h6 {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  display: flex;
+  gap: 12px;
+  font-family: "Space Mono";
+}
+.card .cards .text3 .price {
+  display: flex;
+  margin-top: 25px;
+}
+.card .cards .text3 .price small {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #858584;
+  font-family: "Space Mono";
+}
+.card .cards .text3 .price .ETH {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin-top: 25px;
+  margin-left: -35px;
+  width: 114px;
+  height: 22px;
+}
+.card .cards .text3 .price .Bid {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin-top: 25px;
+  margin-left: 85px;
+  position: relative;
+  right: 80px;
+}
+.card .cards .text3 .price .High {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #858584;
+  font-family: "Space Mono";
+  margin-left: 120px;
+}
+
+footer {
+  margin-top: 700px;
+  width: 1520px;
+  height: 334.0000915527px;
+  background-color: #3b3b3b;
+  color: #ffffff;
+}
+footer .container5 {
+  padding: 40px 146.29px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 107px;
+}
+footer .container5 h5 {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  font-family: "Space Mono";
+}
+footer .container5 p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #cccccc;
+}
+footer .container5 .right input {
+  padding: 19px 20px;
+  border-radius: 20px;
+  border: none;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #2b2b2b;
+  font-family: "Work Sans";
+}
+footer .container5 .right button {
+  border: none;
+  border-radius: 20px;
+  padding: 19px 50px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  background-color: #a259ff;
+  position: relative;
+  right: 45px;
+}
+footer .top {
+  padding: 20px 105.29px;
+  border: 1px solid #858584;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: "Work Sans", sans-serif;
+  background-color: #2B2B2B;
+}
+
+/*# sourceMappingURL=index.css.map */

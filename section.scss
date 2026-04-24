@@ -1,0 +1,58 @@
+section {
+  padding: 40px 155px;
+  height: 870px;
+  display: flex;
+  justify-content: space-between;
+  .auc {
+    width: 295px;
+    height: 237px;
+  }
+  .container1 {
+    .navtext {
+      h2 {
+        @include font(600, 51px, 0%, #ffffff);
+        font-family: "Work Sans";
+      }
+      span {
+        @include font(400, 22px, 0%, #858584);
+        font-family: "Work Sans";
+      }
+      h4 {
+        @include font(700, 22px, 0%, #858584);
+        font-family: "Space Mono";
+      }
+      h5 {
+        @include font(600, 22px, 0%, #ffffff);
+        font-family: "Space Mono";
+      }
+    }
+    .text {
+      h4 {
+        @include font(700, 22px, 0%, #858584);
+        font-family: "Space Mono";
+      }
+      p {
+        @include font(400, 22px, 0%, #ffffff);
+        font-family: "Work Sans";
+      }
+      .View {
+        @include font(400, 22px, 0%, #ffffff);
+        display: flex;
+      }
+      .btns {
+        button {
+          padding: 12px 30px;
+          width: 150px;
+          height: 46px;
+          padding-right: 30px;
+          padding-left: 30px;
+          gap: 12px;
+          border-radius: 20px;
+          @include font(600, 16px, 0%, #FFFFFF);
+          background-color: #3B3B3B;
+          border: none;
+        }
+      }
+    }
+  }
+}

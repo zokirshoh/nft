@@ -1,0 +1,79 @@
+.blog {
+  margin-top: 325px;
+  padding: 80px 145px;
+  @include flex(center, space-between, 150px);
+  h3 {
+    @include font(600, 38px, 0%, #ffffff);
+    font-family: "Work Sans";
+  }
+  button {
+    padding: 19px 50px;
+    display: flex;
+    @include font(600, 16px, 0%, #ffffff);
+    width: 267px;
+    height: 60px;
+    padding-right: 50px;
+    margin-right: 85px;
+    border-radius: 20px;
+    border-width: 2px;
+    border: 2px solid #a259ff;
+    background-color: #2b2b2b;
+  }
+}
+.card {
+  height: 1200px;
+  padding: 80px 145px;
+  gap: 30px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  .cards {
+    padding-top: 15px;
+    gap: 25px;
+    .text3 {
+      width: 330px;
+      height: 213px;
+      background-color: #3b3b3b;
+      position: relative;
+      top: -10px;
+      border-bottom-left-radius: 16px;
+      border-bottom-right-radius: 16px;
+      padding: 20px 30px;
+      h5 {
+        @include font(600, 22px, 0%, #ffffff);
+      }
+      h6 {
+        @include font(400, 16px, 0%, #ffffff);
+        display: flex;
+        gap: 12px;
+        font-family: "Space Mono";
+      }
+      .price {
+        display: flex;
+        margin-top: 25px;
+        small {
+          @include font(400, 12px, 0%, #858584);
+          font-family: "Space Mono";
+        }
+        .ETH {
+          @include font(400, 16px, 0%, #ffffff);
+          margin-top: 25px;
+          margin-left: -35px;
+          width: 114px;
+          height: 22px;
+        }
+        .Bid {
+          @include font(400, 16px, 0%, #ffffff);
+          margin-top: 25px;
+          margin-left: 85px;
+          position: relative;
+          right: 80px;
+        }
+        .High {
+          @include font(400, 12px, 0%, #858584);
+          font-family: "Space Mono";
+          margin-left: 120px;
+        }
+      }
+    }
+  }
+}

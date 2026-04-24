@@ -1,0 +1,28 @@
+nav {
+  padding: 34px 50px;
+  .container {
+    .logo {
+      @include flex(center, space-between, 30px);
+      button {
+        font-family: "Work Sans";
+        padding: 19px 30px;
+        width: 152px;
+        height: 60px;
+        gap: 12px;
+        border-radius: 20px;
+        background-color: #a259ff;
+        @include font(600, 14px, 0%, #ffffff);
+        display: flex;
+        border: none;
+      }
+    }
+    .links {
+      gap: 30px;
+      margin-left: 190px;
+      a {
+        text-decoration: none;
+        @include font(600, 16px, 0%, #ffffff);
+      }
+    }
+  }
+}
